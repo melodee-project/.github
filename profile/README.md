@@ -87,7 +87,7 @@ Once the container is up, visit the web interface (default port from your compos
 
 ## ⚖️ Licensing
 
-Each repository carries its own license. See the `LICENSE` file in each repo.
+Everything in the Melodee Github Organization is released under the MIT License. See the `LICENSE` file in each repo.
 
 ---
 
