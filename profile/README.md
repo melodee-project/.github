@@ -39,7 +39,12 @@ No subscriptions. No proprietary cloud dependency. Your music stays yours.
 | --- | --- |
 | **[Melodee](https://github.com/melodee-project/melodee)** | The core self-hosted music platform, including the API, web administration, authentication, command-line interface and deployment tooling. |
 | **[Melodee for Android](https://github.com/melodee-project/melodee-android-app)** | Native Android music player with integrated Android Auto support. |
-| **[MeloAmp](https://github.com/melodee-project/meloamp)** | Cross-platform desktop music player for Linux, Windows and macOS. |
+| **[MeloJam](https://github.com/melodee-project/melojam)** | Native, art-first desktop music player for Linux, Windows and macOS built with Tauri 2, Rust and React. |
+
+### Archived & Sunsetted Projects
+
+- **[MeloAmp](https://github.com/melodee-project/meloamp)** — Sunsetted Electron desktop client, replaced by [MeloJam](https://github.com/melodee-project/melojam).
+- **[Melodee (.NET)](https://github.com/melodee-project/melodee-net)** — Archived legacy C#/.NET implementation, replaced by the Rust [Melodee](https://github.com/melodee-project/melodee) platform (documentation remains in the [legacy documentation archive](https://melodee.org/legacy/)).
 
 ## What Makes Melodee Different?
 
@@ -63,7 +68,7 @@ Melodee is being developed around a set of core principles:
 | Command-line interface | Rust |
 | Deployment | Docker Compose |
 | Android | Kotlin, Jetpack Compose, Media3 |
-| Desktop | Electron, React |
+| Desktop | Tauri 2, Rust, TypeScript, React |
 | Documentation | Docusaurus |
 
 ## Development Status
